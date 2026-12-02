@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+One SNDKc represents eight shares. The frozen Coinbase snapshot supplies the multiplier.
+
+00:00:06.000 --> 00:00:12.000
+At a simulated $100 per share, one token is worth $800. Ignoring the share conversion misses 87.50%.
+
+00:00:12.000 --> 00:00:18.000
+The official NAV is already per token. Both models value one SNDKc at $725.38 in this snapshot.
+
+00:00:18.000 --> 00:00:23.000
+PMc has a 1.558821… multiplier. The issuer provides no token NAV, so its dollar value stays unknown.
+
+00:00:23.000 --> 00:00:29.000
+At the same simulated $100 per share, ignoring the PMc multiplier understates the value by 35.85%.
+
+00:00:29.000 --> 00:00:35.000
+The agent guard checks the official token NAV. Its default drift limit blocks SNDKc in this local replay.
+
+00:00:35.000 --> 00:00:40.000
+Raise the drift limit to 70,000 basis points. The frozen SNDKc evidence now passes.
+
+00:00:40.000 --> 00:00:45.000
+Cap the position at $10. One CRCLc is worth $48.93 at the frozen NAV, so the guard blocks it.
+
+00:00:45.000 --> 00:00:49.000
+Open the same CRCLc position in reconciliation to check its token NAV.
+
+00:00:49.000 --> 00:00:54.000
+Back in the guard, the $10 cap still blocks CRCLc. JSON and CSV carry the same decision.

@@ -1,0 +1,241 @@
+{
+  "observedAt": "2026-12-02T04:15:49.353Z",
+  "node": "v24.14.1",
+  "command": "vitest run --config vitest.config.ts --reporter=json",
+  "passed": 54,
+  "failed": 0,
+  "skipped": 0,
+  "files": [
+    {
+      "file": "tests/engine.test.ts",
+      "tests": [
+        {
+          "name": "provenance and catalogue rehashes each original HTTP body and joins five unique stock pages",
+          "status": "passed"
+        },
+        {
+          "name": "provenance and catalogue rejects both a detached file digest mismatch and tampering inside a rehashed envelope",
+          "status": "passed"
+        },
+        {
+          "name": "provenance and catalogue counts scope, NAV and positive supply independently",
+          "status": "passed"
+        },
+        {
+          "name": "provenance and catalogue preserves original numeric tokens past binary64 precision",
+          "status": "passed"
+        },
+        {
+          "name": "provenance and catalogue rejects partial pagination and duplicate contracts",
+          "status": "passed"
+        },
+        {
+          "name": "provenance and catalogue uses address identity, rejects ticker ambiguity, and corroborates the primary filing",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units reconciles a one-token share-price scenario for SNDKc",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units reconciles a one-token share-price scenario for PMc",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units uses official token NAV exactly once for an 8x token",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units preserves unknown dollar fields with missing PMc NAV",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units fails closed on invalid multiplier 0",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units fails closed on invalid multiplier -1",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units fails closed on invalid multiplier 0.0000000000000000001",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units fails closed on invalid multiplier NaN",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units handles the largest uint256 holding and rejects overflow input",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units rejects invalid unit string -1",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units rejects invalid unit string 1.2",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units rejects invalid unit string 1e8",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units rejects invalid unit string  1",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units rejects invalid unit string ",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units preserves reverse split signs, fractional UI floors and zero exposure",
+          "status": "passed"
+        },
+        {
+          "name": "integer valuation and units uses exact decimal scientific notation and rejects excess precision",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries allows a complete fresh historical policy at the frozen clock",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries keeps the age limit inclusive and blocks one second later",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries classifies the UTC clock at 2026-12-05T16:00:00Z",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries classifies the UTC clock at 2026-12-01T16:00:00Z",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries classifies the UTC clock at 2026-12-06T16:00:00Z",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries blocks missing NAV, invalid price, future API date and clock rollback",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries blocks a Chainlink price of 0",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries blocks a Chainlink price of -7",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries blocks stale, future, incomplete, wrong-feed and unavailable Chainlink reads",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries compares same-basis prices at and one unit over the divergence limit",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries checks a pause override and the document, ISIN, registry and issuance evidence",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries keeps risk limits exact before formatting and prevents live fallback ALLOW",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries uses exact onchain WAD at a policy boundary and tolerates documented REST-scale precision",
+          "status": "passed"
+        },
+        {
+          "name": "NAV and guard boundaries maps invalid policy to an error and exposes unmapped-feed warning",
+          "status": "passed"
+        },
+        {
+          "name": "nullable CSV reconciliation round trips every field of all 435 rows, including unknown and empty",
+          "status": "passed"
+        },
+        {
+          "name": "nullable CSV reconciliation round trips embedded comma, quote and newline in an evidence field",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/protocol.test.ts",
+      "tests": [
+        {
+          "name": "MCP stdio subprocess initializes, negotiates tools and lists six read-only schemas",
+          "status": "passed"
+        },
+        {
+          "name": "MCP stdio subprocess round trips every tool, structured results and tool-call error recovery",
+          "status": "passed"
+        },
+        {
+          "name": "CLI subprocess exports every field of all rows identically to JSON and nullable CSV",
+          "status": "passed"
+        },
+        {
+          "name": "CLI subprocess runs snapshot, audit and guard without prompts and rejects invalid policy",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "tests/rpc.test.ts",
+      "tests": [
+        {
+          "name": "read-only RPC adapter verifies network identity, selectors, all read values and a single explicit block",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter only uses the canonical UI alias on an unsupported method",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter decodes signed negative Chainlink int256 and the guard rejects it",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter falls through 403 to another endpoint, and reports unknown if both fail",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter bounds actual abort time and reports RPC timeout twice without a fabricated balance",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter rejects malformed RPC envelope, malformed quantity and a wrong chain",
+          "status": "passed"
+        },
+        {
+          "name": "read-only RPC adapter never interprets a mainnet B20 address as a Sepolia token",
+          "status": "passed"
+        },
+        {
+          "name": "data provider degradation and clock resolves the next-page chain and retains exact source hashes",
+          "status": "passed"
+        },
+        {
+          "name": "data provider degradation and clock fails clearly on a repeated API cursor",
+          "status": "passed"
+        },
+        {
+          "name": "data provider degradation and clock falls back to a verified full capture after malformed JSON or HTTP 403",
+          "status": "passed"
+        },
+        {
+          "name": "data provider degradation and clock keeps a high-water clock between live readings",
+          "status": "passed"
+        },
+        {
+          "name": "data provider degradation and clock offline wallet and network tools explicitly decline to synthesize balances or block data",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

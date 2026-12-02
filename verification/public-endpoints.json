@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "url": "https://api.coinbase.com/v1/tokenized-stocks/metadata/SNDKc",
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-02T02:34:32.455Z",
+    "sha256": "2c230c793e356c5728ac32e72ef78e84d84243cdde56fc5e914c30b817a2ca9f",
+    "body": "{\"contract_address\":\"0xb200000000000000000000397293Cb8cda9a10c5\", \"name\":\"Sandisk Corporation\", \"symbol\":\"SNDKc\", \"image\":\"https://api.coinbase.com/v1/tokenized-stocks/images/SNDKc.png\", \"prospectus_url\":\"https://api.coinbase.com/v1/tokenized-stocks/prospectus/SNDKc.pdf\", \"description\":\"About Sandisk Corporation (Coinbase Tokenized Stock) (SNDKc)\\n\\nSandisk Corporation (Coinbase Tokenized Stock) is an onchain certificate that provides economic exposure to shares of Sandisk Corporation through a tokenized security issued by Coinbase Onchain SPV Ltd in the Abu Dhabi Global Market (ADGM).\\n\\nEach token initially represents a 1:1 beneficial interest in shares held in a segregated custody account with a regulated broker-dealer and custodian. The applicable share-to-token ratio may change over time to reflect reinvested distributions, fees, taxes, corporate actions, and other adjustments.\\n\\nThe token can be held and transferred through supported blockchain networks and used in decentralized finance markets. Dividends and other distributions received on the underlying shares are generally reinvested, after applicable taxes, fees, and expenses, with the resulting economic benefit reflected through an adjustment to the share-to-token ratio.\\n\\nWhat Is Sandisk Corporation (Coinbase Tokenized Stock)?\\n\\nSandisk Corporation (Coinbase Tokenized Stock) is part of Coinbase’s onchain capital-markets infrastructure, designed to represent traditional financial instruments as regulated digital securities.\\n\\nThe token is a certificate over shares rather than a direct investment in Sandisk Corporation. Each token represents a proportional beneficial interest in the pool of underlying shares and related property held on trust by Coinbase Onchain SPV Ltd. The underlying shares are held in segregated custody, while Onchain Marketplace Ltd operates the tokenization infrastructure and maintains the definitive legal ownership register in its capacity as a Central Securities Depositary.\\n\\nAuthorized Participants create tokens by delivering the corresponding underlying shares or subscription value. Eligible holders who satisfy applicable vesting, identity-verification, sanctions, and compliance requirements may redeem tokens for the underlying shares or through another supported settlement method.\", \"adgm_isin\":\"AE000A4AWGU5\"}"
+  },
+  "totalSupply": {
+    "url": "https://api.coinbase.com/v1/tokenized-stocks/total-supply/0xb200000000000000000000397293Cb8cda9a10c5",
+    "httpStatus": 200,
+    "fetchedAt": "2026-12-02T02:34:32.271Z",
+    "sha256": "92c3c091ab92c82b897061d472d8929eecd6ed315912a19cf6dc10175b49880d",
+    "body": "2738.16353669"
+  },
+  "normalizedSupply": "2738.16353669"
+}

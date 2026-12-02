@@ -1,0 +1,76 @@
+{
+  "observedAt": "2026-12-02T02:34:33.590Z",
+  "accountRole": "Issuer-published Base token factory address used as the public sample account",
+  "stock": "SNDKc",
+  "apiCapturedAt": "2026-12-02T02:24:38Z",
+  "mainnet": {
+    "status": "READ",
+    "source": "LIVE_RPC",
+    "network": "base",
+    "chainId": 8453,
+    "endpoint": "https://mainnet.base.org",
+    "block": "0x3def197",
+    "observedAt": "2026-12-02T02:34:33.590Z",
+    "result": {
+      "position": {
+        "wallet": "0x4bA3E29E254F25E94E61C4c9d67b37027331534D",
+        "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+        "rawBalanceUnits": "0",
+        "uiBalanceUnits": "0",
+        "uiMethod": "balanceOfUI",
+        "shareEquivalent": "0",
+        "totalSupplyUnits": "273816353669",
+        "onchainMultiplier": "8",
+        "balancesAgree": true,
+        "multiplierWad": "8000000000000000000"
+      },
+      "oracle": {
+        "status": "READ",
+        "round": {
+          "roundId": "36893488147419109441",
+          "price": "721.6598304",
+          "startedAt": "2026-12-02T02:30:42.000Z",
+          "updatedAt": "2026-12-02T02:30:55.000Z",
+          "answeredInRound": "36893488147419109441",
+          "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+          "block": "0x3def197"
+        }
+      }
+    }
+  },
+  "sepolia": {
+    "status": "READ",
+    "source": "LIVE_RPC",
+    "network": "base-sepolia",
+    "chainId": 84532,
+    "endpoint": "https://sepolia.base.org",
+    "block": "0x3f36ddd",
+    "observedAt": "2026-12-02T02:34:32.765Z",
+    "result": {
+      "verified": true
+    }
+  },
+  "comparison": {
+    "state": "FRESH",
+    "reasons": [],
+    "ageSeconds": 1298,
+    "maxNavAgeMinutes": 60,
+    "updatedAt": "2026-12-02T02:12:55Z",
+    "oracleStatus": "READ",
+    "oracle": {
+      "status": "READ",
+      "round": {
+        "roundId": "36893488147419109441",
+        "price": "721.6598304",
+        "startedAt": "2026-12-02T02:30:42.000Z",
+        "updatedAt": "2026-12-02T02:30:55.000Z",
+        "answeredInRound": "36893488147419109441",
+        "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+        "block": "0x3def197"
+      }
+    },
+    "divergenceBps": "51.263816",
+    "maxDivergenceBps": 100,
+    "evaluatedAt": "2026-12-02T02:34:33.590Z"
+  }
+}

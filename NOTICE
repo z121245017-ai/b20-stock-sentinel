@@ -1,0 +1,25 @@
+B20 Stock Sentinel
+Original software copyright 2026 B20 Stock Sentinel contributors. MIT license.
+
+The browser bundle includes React, React DOM and Scheduler from the React
+project (MIT). Instrument Sans and IBM Plex Mono font subsets are distributed
+under the SIL Open Font License 1.1. The build ships their full notices in
+THIRD_PARTY_LICENSES.txt and embeds them in offline.html. Font source
+distributions are @fontsource-variable/instrument-sans 5.3.0 and
+@fontsource/ibm-plex-mono 5.3.0. Font copyright notices accompany the
+source binaries in web/src/fonts/.
+
+The stdio, CLI and build tools use the upstream packages pinned by
+package-lock.json, including the Model Context Protocol TypeScript SDK, Zod,
+@noble/hashes, Vite, Vitest and Playwright Core. Unmodified vendored npm
+archives retain their authors' licenses and notices. See vendor/index.json
+and each package's license and repository metadata for its source.
+The unmodified Lightning CSS 1.33.0 native build dependencies are covered
+by MPL-2.0. Source is available from https://github.com/parcel-bundler/lightningcss
+at the release corresponding to the locked package version.
+
+The frozen reference records originate from the public Coinbase Tokenized
+Stocks API. Issuer descriptions, data, ADGM filings, trademarks, and
+Chainlink reference values retain their respective rights. The project's
+MIT license applies to original software. Prospectus PDFs are linked at
+the issuer's regulatory host. This is an independent research project.

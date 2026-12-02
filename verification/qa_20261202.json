@@ -1,0 +1,384 @@
+{
+  "observedAt": "2026-12-02T04:14:39.031Z",
+  "browser": "Headless Chromium 158.0.8127.37",
+  "source": "production dist served on loopback",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "screenshot": "radar-1440x900.png",
+      "firstScreen": {
+        "defaultAction": {
+          "top": 537,
+          "bottom": 575
+        },
+        "allAction": {
+          "top": 537,
+          "bottom": 575
+        },
+        "reconciliation": {
+          "top": 402,
+          "bottom": 502
+        },
+        "verdict": {
+          "top": 402,
+          "bottom": 482
+        }
+      },
+      "policyArrowGapCssPx": 10,
+      "keyboard": [
+        {
+          "count": 100,
+          "tabStops": 1,
+          "columns": 20,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        },
+        {
+          "count": 435,
+          "tabStops": 1,
+          "columns": 20,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        }
+      ],
+      "searchSelectionAndEmptyState": true,
+      "policyPersistence": {
+        "ticker": "CRCLc",
+        "rawUnits": "100000000",
+        "referenceUsd": "48.92999464",
+        "capUsd": "10",
+        "before": "BLOCK",
+        "after": "BLOCK",
+        "reason": "POSITION_CAP_EXCEEDED",
+        "callAndExportUnchanged": true,
+        "invalidDraftRetained": true,
+        "explicitResetVerified": true,
+        "relaxedSndkcVerdict": "ALLOW"
+      },
+      "checkedStates": [
+        {
+          "name": "radar first page",
+          "overflow": 0
+        },
+        {
+          "name": "radar full catalogue",
+          "overflow": 0
+        },
+        {
+          "name": "share reconciliation",
+          "overflow": 0
+        },
+        {
+          "name": "policy verdict",
+          "overflow": 0
+        },
+        {
+          "name": "expanded decision",
+          "overflow": 0
+        },
+        {
+          "name": "expanded provenance",
+          "overflow": 0
+        },
+        {
+          "name": "offline fallback",
+          "overflow": 0
+        }
+      ],
+      "console_errors": 0,
+      "page_errors": 0,
+      "horizontal_overflow_px": 0,
+      "guard_export_equal": true
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "screenshot": "radar-768x900.png",
+      "firstScreen": {
+        "defaultAction": {
+          "top": 487,
+          "bottom": 526
+        },
+        "allAction": {
+          "top": 487,
+          "bottom": 526
+        },
+        "reconciliation": {
+          "top": 372,
+          "bottom": 437
+        },
+        "verdict": {
+          "top": 372,
+          "bottom": 416
+        }
+      },
+      "policyArrowGapCssPx": 10,
+      "keyboard": [
+        {
+          "count": 100,
+          "tabStops": 1,
+          "columns": 12,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        },
+        {
+          "count": 435,
+          "tabStops": 1,
+          "columns": 12,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        }
+      ],
+      "searchSelectionAndEmptyState": true,
+      "policyPersistence": {
+        "ticker": "CRCLc",
+        "rawUnits": "100000000",
+        "referenceUsd": "48.92999464",
+        "capUsd": "10",
+        "before": "BLOCK",
+        "after": "BLOCK",
+        "reason": "POSITION_CAP_EXCEEDED",
+        "callAndExportUnchanged": true,
+        "invalidDraftRetained": true,
+        "explicitResetVerified": true,
+        "relaxedSndkcVerdict": "ALLOW"
+      },
+      "checkedStates": [
+        {
+          "name": "radar first page",
+          "overflow": 0
+        },
+        {
+          "name": "radar full catalogue",
+          "overflow": 0
+        },
+        {
+          "name": "share reconciliation",
+          "overflow": 0
+        },
+        {
+          "name": "policy verdict",
+          "overflow": 0
+        },
+        {
+          "name": "expanded decision",
+          "overflow": 0
+        },
+        {
+          "name": "expanded provenance",
+          "overflow": 0
+        },
+        {
+          "name": "offline fallback",
+          "overflow": 0
+        }
+      ],
+      "console_errors": 0,
+      "page_errors": 0,
+      "horizontal_overflow_px": 0,
+      "guard_export_equal": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screenshot": "radar-390x844.png",
+      "firstScreen": {
+        "defaultAction": {
+          "top": 541,
+          "bottom": 580
+        },
+        "allAction": {
+          "top": 541,
+          "bottom": 580
+        },
+        "reconciliation": {
+          "top": 414,
+          "bottom": 476
+        },
+        "verdict": {
+          "top": 414,
+          "bottom": 456
+        }
+      },
+      "policyArrowGapCssPx": 10,
+      "keyboard": [
+        {
+          "count": 100,
+          "tabStops": 1,
+          "columns": 10,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        },
+        {
+          "count": 435,
+          "tabStops": 1,
+          "columns": 10,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        }
+      ],
+      "searchSelectionAndEmptyState": true,
+      "policyPersistence": {
+        "ticker": "CRCLc",
+        "rawUnits": "100000000",
+        "referenceUsd": "48.92999464",
+        "capUsd": "10",
+        "before": "BLOCK",
+        "after": "BLOCK",
+        "reason": "POSITION_CAP_EXCEEDED",
+        "callAndExportUnchanged": true,
+        "invalidDraftRetained": true,
+        "explicitResetVerified": true,
+        "relaxedSndkcVerdict": "ALLOW"
+      },
+      "checkedStates": [
+        {
+          "name": "radar first page",
+          "overflow": 0
+        },
+        {
+          "name": "radar full catalogue",
+          "overflow": 0
+        },
+        {
+          "name": "share reconciliation",
+          "overflow": 0
+        },
+        {
+          "name": "policy verdict",
+          "overflow": 0
+        },
+        {
+          "name": "expanded decision",
+          "overflow": 0
+        },
+        {
+          "name": "expanded provenance",
+          "overflow": 0
+        },
+        {
+          "name": "offline fallback",
+          "overflow": 0
+        }
+      ],
+      "console_errors": 0,
+      "page_errors": 0,
+      "horizontal_overflow_px": 0,
+      "guard_export_equal": true
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "screenshot": "radar-320x740.png",
+      "firstScreen": {
+        "defaultAction": {
+          "top": 574,
+          "bottom": 613
+        },
+        "allAction": {
+          "top": 574,
+          "bottom": 613
+        },
+        "reconciliation": {
+          "top": 478,
+          "bottom": 541
+        },
+        "verdict": {
+          "top": 414,
+          "bottom": 456
+        }
+      },
+      "policyArrowGapCssPx": 10,
+      "keyboard": [
+        {
+          "count": 100,
+          "tabStops": 1,
+          "columns": 10,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        },
+        {
+          "count": 435,
+          "tabStops": 1,
+          "columns": 10,
+          "arrowAndBoundaryKeys": true,
+          "oneTabExits": true
+        }
+      ],
+      "searchSelectionAndEmptyState": true,
+      "policyPersistence": {
+        "ticker": "CRCLc",
+        "rawUnits": "100000000",
+        "referenceUsd": "48.92999464",
+        "capUsd": "10",
+        "before": "BLOCK",
+        "after": "BLOCK",
+        "reason": "POSITION_CAP_EXCEEDED",
+        "callAndExportUnchanged": true,
+        "invalidDraftRetained": true,
+        "explicitResetVerified": true,
+        "relaxedSndkcVerdict": "ALLOW"
+      },
+      "checkedStates": [
+        {
+          "name": "radar first page",
+          "overflow": 0
+        },
+        {
+          "name": "radar full catalogue",
+          "overflow": 0
+        },
+        {
+          "name": "share reconciliation",
+          "overflow": 0
+        },
+        {
+          "name": "policy verdict",
+          "overflow": 0
+        },
+        {
+          "name": "expanded decision",
+          "overflow": 0
+        },
+        {
+          "name": "expanded provenance",
+          "overflow": 0
+        },
+        {
+          "name": "offline fallback",
+          "overflow": 0
+        }
+      ],
+      "console_errors": 0,
+      "page_errors": 0,
+      "horizontal_overflow_px": 0,
+      "guard_export_equal": true
+    }
+  ],
+  "additional": {
+    "fullExport": {
+      "rows": 435,
+      "fieldsPerRow": 39,
+      "identical": true
+    },
+    "offlineDoubleClick": {
+      "onlineAndOfflineFileMode": true,
+      "setupCommandsVerified": true,
+      "walletSetupVerified": true,
+      "guardExportsEqual": true,
+      "externalRequests": 0,
+      "errors": 0,
+      "sndkcScenario": "87.50%"
+    },
+    "weakNetwork": {
+      "fallbackMs": 13472,
+      "snapshotInteractiveWhileLoading": true
+    },
+    "rpcFailure": {
+      "injected": true,
+      "position": "unknown"
+    }
+  },
+  "passed": true
+}

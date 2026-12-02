@@ -1,0 +1,613 @@
+{
+  "observedAt": "2026-12-02T02:54:17.745Z",
+  "transport": "local child-process stdio",
+  "frames": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "b20-wire-acceptance",
+            "version": "1.0"
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {
+            "tools": {
+              "listChanged": true
+            }
+          },
+          "serverInfo": {
+            "name": "b20-stock-sentinel",
+            "version": "1.0.0"
+          },
+          "instructions": "Read-only research. Offline ALLOW is a historical policy result. Fields marked SIMULATED_SHARE_PRICE are local scenarios."
+        },
+        "jsonrpc": "2.0",
+        "id": 1
+      }
+    },
+    {
+      "notification": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "tools/list",
+        "params": {}
+      },
+      "response": {
+        "result": {
+          "tools": [
+            {
+              "name": "b20_list_stocks",
+              "description": "Page a verified Base catalogue. first100 is the original API first page. Returns registry-linked instruments and scope coverage.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                  "scope": {
+                    "type": "string",
+                    "enum": [
+                      "first100",
+                      "all"
+                    ]
+                  },
+                  "offset": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 4350
+                  }
+                },
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            },
+            {
+              "name": "b20_audit_multiplier_drift",
+              "description": "Reconcile token units and share equivalents. TOKEN_NAV includes the multiplier. A simulated equity price is USD per underlying share.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                  "ticker": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 90
+                  },
+                  "rawBalanceUnits": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9]\\d{0,77})$"
+                  },
+                  "basis": {
+                    "type": "string",
+                    "enum": [
+                      "TOKEN_NAV",
+                      "SIMULATED_SHARE_PRICE"
+                    ]
+                  },
+                  "sharePriceUsd": {
+                    "type": "string",
+                    "maxLength": 120,
+                    "pattern": "^\\d+(?:\\.\\d{1,18})?$"
+                  }
+                },
+                "required": [
+                  "ticker"
+                ],
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            },
+            {
+              "name": "b20_check_nav_freshness",
+              "description": "Assess reference age and compare a mapped Chainlink total-return round in live mode.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                  "ticker": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 90
+                  },
+                  "maxNavAgeMinutes": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 525600
+                  },
+                  "maxDivergenceBps": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  }
+                },
+                "required": [
+                  "ticker"
+                ],
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            },
+            {
+              "name": "b20_evaluate_agent_guard",
+              "description": "Evaluate a local read-only position policy. Returns ALLOW, WARN or BLOCK, reasons, evidence and corrected units.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                  "ticker": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 90
+                  },
+                  "rawBalanceUnits": {
+                    "type": "string",
+                    "pattern": "^(0|[1-9]\\d{0,77})$"
+                  },
+                  "maxMultiplierDriftBps": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9007199254740991
+                  },
+                  "maxNavAgeMinutes": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 525600
+                  },
+                  "maxPositionUsd": {
+                    "type": "string",
+                    "maxLength": 120,
+                    "pattern": "^\\d+(?:\\.\\d{1,18})?$"
+                  },
+                  "requireProspectus": {
+                    "type": "boolean"
+                  },
+                  "allowPaused": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "ticker",
+                  "rawBalanceUnits",
+                  "maxMultiplierDriftBps",
+                  "maxNavAgeMinutes",
+                  "maxPositionUsd",
+                  "requireProspectus",
+                  "allowPaused"
+                ],
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            },
+            {
+              "name": "b20_inspect_wallet_exposure",
+              "description": "Read a public account for one verified B20 token at a pinned block. Snapshot or failed RPC yields an unknown balance.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                  "ticker": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 90
+                  },
+                  "wallet": {
+                    "type": "string",
+                    "pattern": "^0x[0-9a-fA-F]{40}$"
+                  }
+                },
+                "required": [
+                  "ticker",
+                  "wallet"
+                ],
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            },
+            {
+              "name": "b20_probe_network",
+              "description": "Read chain ID and current block on the selected network. Snapshot mode reports NOT_READ.",
+              "inputSchema": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {},
+                "additionalProperties": false
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+              },
+              "execution": {
+                "taskSupport": "forbidden"
+              }
+            }
+          ]
+        },
+        "jsonrpc": "2.0",
+        "id": 2
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_list_stocks",
+          "arguments": {
+            "limit": 1
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"source\":\"FROZEN_API\",\"capturedAt\":\"2026-12-02T02:24:38Z\",\"snapshotSha256\":\"425974f37484bbdc2f89ccaffc0cb233e7637018b8475e072fe2cef748b32388\",\"warning\":null,\"scope\":\"first100\",\"count\":100,\"catalogCount\":435,\"offset\":0,\"nextOffset\":1,\"navCovered\":10,\"prospectusCovered\":99,\"positiveSupply\":100,\"stocks\":[{\"contract\":\"0xb200000000000000000000000D3176ee4af1102d\",\"ticker\":\"RKTc\",\"name\":\"Rocket Companies, Inc.\",\"decimals\":8,\"supply\":\"1630\",\"multiplier\":\"1\",\"isin\":\"US77311W1018\",\"adgmIsin\":\"AE000A4AXJY9\",\"firstMint\":\"2026-11-24T11:05:51Z\",\"paused\":[],\"nav\":null,\"updatedAt\":null,\"feed\":null,\"page\":1,\"primaryProspectus\":\"https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-rktc---2oct2026_10_02_2026_12-36-45.pdf\"}]}"
+            }
+          ],
+          "structuredContent": {
+            "source": "FROZEN_API",
+            "capturedAt": "2026-12-02T02:24:38Z",
+            "snapshotSha256": "425974f37484bbdc2f89ccaffc0cb233e7637018b8475e072fe2cef748b32388",
+            "warning": null,
+            "scope": "first100",
+            "count": 100,
+            "catalogCount": 435,
+            "offset": 0,
+            "nextOffset": 1,
+            "navCovered": 10,
+            "prospectusCovered": 99,
+            "positiveSupply": 100,
+            "stocks": [
+              {
+                "contract": "0xb200000000000000000000000D3176ee4af1102d",
+                "ticker": "RKTc",
+                "name": "Rocket Companies, Inc.",
+                "decimals": 8,
+                "supply": "1630",
+                "multiplier": "1",
+                "isin": "US77311W1018",
+                "adgmIsin": "AE000A4AXJY9",
+                "firstMint": "2026-11-24T11:05:51Z",
+                "paused": [],
+                "nav": null,
+                "updatedAt": null,
+                "feed": null,
+                "page": 1,
+                "primaryProspectus": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-rktc---2oct2026_10_02_2026_12-36-45.pdf"
+              }
+            ]
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 3
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_audit_multiplier_drift",
+          "arguments": {
+            "ticker": "PMc",
+            "basis": "SIMULATED_SHARE_PRICE",
+            "sharePriceUsd": "100"
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"source\":\"FROZEN_API\",\"capturedAt\":\"2026-12-02T02:24:38Z\",\"warning\":null,\"scenario\":\"LOCAL_SIMULATION\",\"ticker\":\"PMc\",\"contract\":\"0xB2000000000000000000008FC2A8C23cf5937b66\",\"basis\":\"SIMULATED_SHARE_PRICE\",\"price_usd\":\"100\",\"raw_balance_units\":\"100000000\",\"normalized_tokens\":\"1\",\"multiplier\":\"1.558821201905387\",\"share_equivalent_ui\":\"1.5588212\",\"naive_erc20_usd\":\"100\",\"true_b20_usd\":\"155.8821201905387\",\"mispricing_delta_usd\":\"55.8821201905387\",\"mispricing_bps\":\"3584.896082\",\"mispricing_pct\":\"35.85\",\"unit_mismatch_pct\":\"35.85\",\"multiplier_drift_bps\":\"5588.21201905387\"}"
+            }
+          ],
+          "structuredContent": {
+            "source": "FROZEN_API",
+            "capturedAt": "2026-12-02T02:24:38Z",
+            "warning": null,
+            "scenario": "LOCAL_SIMULATION",
+            "ticker": "PMc",
+            "contract": "0xB2000000000000000000008FC2A8C23cf5937b66",
+            "basis": "SIMULATED_SHARE_PRICE",
+            "price_usd": "100",
+            "raw_balance_units": "100000000",
+            "normalized_tokens": "1",
+            "multiplier": "1.558821201905387",
+            "share_equivalent_ui": "1.5588212",
+            "naive_erc20_usd": "100",
+            "true_b20_usd": "155.8821201905387",
+            "mispricing_delta_usd": "55.8821201905387",
+            "mispricing_bps": "3584.896082",
+            "mispricing_pct": "35.85",
+            "unit_mismatch_pct": "35.85",
+            "multiplier_drift_bps": "5588.21201905387"
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 4
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_check_nav_freshness",
+          "arguments": {
+            "ticker": "SNDKc"
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ticker\":\"SNDKc\",\"source\":\"FROZEN_API\",\"capturedAt\":\"2026-12-02T02:24:38Z\",\"warning\":null,\"state\":\"FRESH\",\"reasons\":[],\"ageSeconds\":703,\"maxNavAgeMinutes\":60,\"updatedAt\":\"2026-12-02T02:12:55Z\",\"oracleStatus\":\"NOT_READ\",\"oracle\":{\"status\":\"NOT_READ\"},\"divergenceBps\":null,\"maxDivergenceBps\":100,\"evaluatedAt\":\"2026-12-02T02:24:38Z\"}"
+            }
+          ],
+          "structuredContent": {
+            "ticker": "SNDKc",
+            "source": "FROZEN_API",
+            "capturedAt": "2026-12-02T02:24:38Z",
+            "warning": null,
+            "state": "FRESH",
+            "reasons": [],
+            "ageSeconds": 703,
+            "maxNavAgeMinutes": 60,
+            "updatedAt": "2026-12-02T02:12:55Z",
+            "oracleStatus": "NOT_READ",
+            "oracle": {
+              "status": "NOT_READ"
+            },
+            "divergenceBps": null,
+            "maxDivergenceBps": 100,
+            "evaluatedAt": "2026-12-02T02:24:38Z"
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 5
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_evaluate_agent_guard",
+          "arguments": {
+            "ticker": "SNDKc",
+            "rawBalanceUnits": "100000000",
+            "maxMultiplierDriftBps": 100,
+            "maxNavAgeMinutes": 60,
+            "maxPositionUsd": "10000",
+            "requireProspectus": true,
+            "allowPaused": false
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"decision\":\"BLOCK\",\"reasons\":[\"MULTIPLIER_DRIFT_LIMIT\"],\"blockReasons\":[\"MULTIPLIER_DRIFT_LIMIT\"],\"warnings\":[],\"safeShareEquivalent\":\"8\",\"multiplierEvidence\":{\"apiMultiplier\":\"8\",\"onchain\":null,\"comparison\":null},\"values\":{\"ticker\":\"SNDKc\",\"contract\":\"0xb200000000000000000000397293Cb8cda9a10c5\",\"basis\":\"TOKEN_NAV\",\"price_usd\":\"725.37839688\",\"raw_balance_units\":\"100000000\",\"normalized_tokens\":\"1\",\"multiplier\":\"8\",\"share_equivalent_ui\":\"8\",\"naive_erc20_usd\":\"725.37839688\",\"true_b20_usd\":\"725.37839688\",\"mispricing_delta_usd\":\"0\",\"mispricing_bps\":\"0\",\"mispricing_pct\":\"0.00\",\"unit_mismatch_pct\":\"87.50\",\"multiplier_drift_bps\":\"70000\"},\"nav\":{\"state\":\"FRESH\",\"reasons\":[],\"ageSeconds\":703,\"maxNavAgeMinutes\":60,\"updatedAt\":\"2026-12-02T02:12:55Z\",\"oracleStatus\":\"NOT_READ\",\"oracle\":{\"status\":\"NOT_READ\"},\"divergenceBps\":null,\"maxDivergenceBps\":100,\"evaluatedAt\":\"2026-12-02T02:24:38Z\"},\"source\":\"FROZEN_API\",\"decisionContext\":\"HISTORICAL_POLICY_REPLAY\",\"evaluatedAt\":\"2026-12-02T02:24:38Z\",\"capturedAt\":\"2026-12-02T02:24:38Z\",\"policy\":{\"ticker\":\"SNDKc\",\"rawBalanceUnits\":\"100000000\",\"maxMultiplierDriftBps\":100,\"maxNavAgeMinutes\":60,\"maxPositionUsd\":\"10000\",\"requireProspectus\":true,\"allowPaused\":false},\"registry\":{\"policy\":\"0x8453000000000000000000000000000000000002\",\"manager\":\"0xD1Ca4dAcdf3231011D175351f1f02D15C7c5664C\",\"factory\":\"0x4bA3E29E254F25E94E61C4c9d67b37027331534D\"},\"evidence\":{\"contract\":\"0xb200000000000000000000397293Cb8cda9a10c5\",\"isin\":\"US80004C2008\",\"adgmIsin\":\"AE000A4AWGU5\",\"firstMint\":\"2026-09-03T18:13:27Z\",\"supply\":\"2734.66353669\",\"pausedFeatures\":[],\"prospectuses\":[{\"url\":\"https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-sndkc---3sept2026.pdf\",\"type\":\"primary\",\"date\":\"2026-09-03\"}],\"feed\":\"0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA\"}}"
+            }
+          ],
+          "structuredContent": {
+            "decision": "BLOCK",
+            "reasons": [
+              "MULTIPLIER_DRIFT_LIMIT"
+            ],
+            "blockReasons": [
+              "MULTIPLIER_DRIFT_LIMIT"
+            ],
+            "warnings": [],
+            "safeShareEquivalent": "8",
+            "multiplierEvidence": {
+              "apiMultiplier": "8",
+              "onchain": null,
+              "comparison": null
+            },
+            "values": {
+              "ticker": "SNDKc",
+              "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+              "basis": "TOKEN_NAV",
+              "price_usd": "725.37839688",
+              "raw_balance_units": "100000000",
+              "normalized_tokens": "1",
+              "multiplier": "8",
+              "share_equivalent_ui": "8",
+              "naive_erc20_usd": "725.37839688",
+              "true_b20_usd": "725.37839688",
+              "mispricing_delta_usd": "0",
+              "mispricing_bps": "0",
+              "mispricing_pct": "0.00",
+              "unit_mismatch_pct": "87.50",
+              "multiplier_drift_bps": "70000"
+            },
+            "nav": {
+              "state": "FRESH",
+              "reasons": [],
+              "ageSeconds": 703,
+              "maxNavAgeMinutes": 60,
+              "updatedAt": "2026-12-02T02:12:55Z",
+              "oracleStatus": "NOT_READ",
+              "oracle": {
+                "status": "NOT_READ"
+              },
+              "divergenceBps": null,
+              "maxDivergenceBps": 100,
+              "evaluatedAt": "2026-12-02T02:24:38Z"
+            },
+            "source": "FROZEN_API",
+            "decisionContext": "HISTORICAL_POLICY_REPLAY",
+            "evaluatedAt": "2026-12-02T02:24:38Z",
+            "capturedAt": "2026-12-02T02:24:38Z",
+            "policy": {
+              "ticker": "SNDKc",
+              "rawBalanceUnits": "100000000",
+              "maxMultiplierDriftBps": 100,
+              "maxNavAgeMinutes": 60,
+              "maxPositionUsd": "10000",
+              "requireProspectus": true,
+              "allowPaused": false
+            },
+            "registry": {
+              "policy": "0x8453000000000000000000000000000000000002",
+              "manager": "0xD1Ca4dAcdf3231011D175351f1f02D15C7c5664C",
+              "factory": "0x4bA3E29E254F25E94E61C4c9d67b37027331534D"
+            },
+            "evidence": {
+              "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+              "isin": "US80004C2008",
+              "adgmIsin": "AE000A4AWGU5",
+              "firstMint": "2026-09-03T18:13:27Z",
+              "supply": "2734.66353669",
+              "pausedFeatures": [],
+              "prospectuses": [
+                {
+                  "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-sndkc---3sept2026.pdf",
+                  "type": "primary",
+                  "date": "2026-09-03"
+                }
+              ],
+              "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA"
+            }
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 6
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 7,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_inspect_wallet_exposure",
+          "arguments": {
+            "ticker": "SNDKc",
+            "wallet": "0x498581ff718922c3f8e6a244956af099b2652b2b"
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"status\":\"UNKNOWN\",\"source\":\"FROZEN_API\",\"reason\":\"WALLET_NOT_IN_SNAPSHOT\",\"wallet\":\"0x498581ff718922c3f8e6a244956af099b2652b2b\",\"ticker\":\"SNDKc\",\"position\":null}"
+            }
+          ],
+          "structuredContent": {
+            "status": "UNKNOWN",
+            "source": "FROZEN_API",
+            "reason": "WALLET_NOT_IN_SNAPSHOT",
+            "wallet": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+            "ticker": "SNDKc",
+            "position": null
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 7
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 8,
+        "method": "tools/call",
+        "params": {
+          "name": "b20_probe_network",
+          "arguments": {}
+        }
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"status\":\"NOT_READ\",\"source\":\"FROZEN_API\",\"network\":\"base\"}"
+            }
+          ],
+          "structuredContent": {
+            "status": "NOT_READ",
+            "source": "FROZEN_API",
+            "network": "base"
+          }
+        },
+        "jsonrpc": "2.0",
+        "id": 8
+      }
+    }
+  ]
+}

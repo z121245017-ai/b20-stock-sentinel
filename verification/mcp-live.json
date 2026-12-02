@@ -1,0 +1,273 @@
+{
+  "version": {
+    "name": "b20-stock-sentinel",
+    "version": "1.0.0"
+  },
+  "checkedAt": "2026-12-02T02:48:40.326Z",
+  "results": {
+    "b20_list_stocks": {
+      "source": "LIVE_API",
+      "capturedAt": "2026-12-02T02:48:42.629Z",
+      "snapshotSha256": null,
+      "warning": null,
+      "scope": "all",
+      "count": 435,
+      "catalogCount": 435,
+      "offset": 0,
+      "nextOffset": 1,
+      "navCovered": 13,
+      "prospectusCovered": 434,
+      "positiveSupply": 173,
+      "stocks": [
+        {
+          "contract": "0xb200000000000000000000000D3176ee4af1102d",
+          "ticker": "RKTc",
+          "name": "Rocket Companies, Inc.",
+          "decimals": 8,
+          "supply": "1630",
+          "multiplier": "1",
+          "isin": "US77311W1018",
+          "adgmIsin": "AE000A4AXJY9",
+          "firstMint": "2026-11-24T11:05:51Z",
+          "paused": [],
+          "nav": null,
+          "updatedAt": null,
+          "feed": null,
+          "page": 1,
+          "primaryProspectus": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-rktc---2oct2026_10_02_2026_12-36-45.pdf"
+        }
+      ]
+    },
+    "b20_check_nav_freshness": {
+      "ticker": "SNDKc",
+      "source": "LIVE_API",
+      "capturedAt": "2026-12-02T02:48:42.629Z",
+      "warning": null,
+      "state": "FRESH",
+      "reasons": [],
+      "ageSeconds": 1069,
+      "maxNavAgeMinutes": 60,
+      "updatedAt": "2026-12-02T02:30:55Z",
+      "oracleStatus": "READ",
+      "oracle": {
+        "status": "READ",
+        "round": {
+          "roundId": "36893488147419109441",
+          "price": "721.6598304",
+          "startedAt": "2026-12-02T02:30:42.000Z",
+          "updatedAt": "2026-12-02T02:30:55.000Z",
+          "answeredInRound": "36893488147419109441",
+          "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+          "block": "0x3df0234"
+        },
+        "tokenMultiplier": {
+          "value": "8",
+          "block": "0x3df0234"
+        }
+      },
+      "divergenceBps": "0",
+      "maxDivergenceBps": 100,
+      "evaluatedAt": "2026-12-02T02:48:44.142Z"
+    },
+    "b20_inspect_wallet_exposure": {
+      "status": "READ",
+      "source": "LIVE_RPC",
+      "catalogSource": "LIVE_API",
+      "capturedAt": "2026-12-02T02:48:42.629Z",
+      "ticker": "SNDKc",
+      "receipt": {
+        "status": "READ",
+        "source": "LIVE_RPC",
+        "network": "base",
+        "chainId": 8453,
+        "endpoint": "https://mainnet.base.org",
+        "block": "0x3df023a",
+        "observedAt": "2026-12-02T02:48:45.557Z",
+        "result": {
+          "position": {
+            "wallet": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+            "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+            "rawBalanceUnits": "1560794904",
+            "uiBalanceUnits": "12486359232",
+            "uiMethod": "balanceOfUI",
+            "shareEquivalent": "124.86359232",
+            "totalSupplyUnits": "274691353669",
+            "onchainMultiplier": "8",
+            "balancesAgree": true,
+            "multiplierWad": "8000000000000000000"
+          },
+          "oracle": {
+            "status": "READ",
+            "round": {
+              "roundId": "36893488147419109441",
+              "price": "721.6598304",
+              "startedAt": "2026-12-02T02:30:42.000Z",
+              "updatedAt": "2026-12-02T02:30:55.000Z",
+              "answeredInRound": "36893488147419109441",
+              "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+              "block": "0x3df023a"
+            },
+            "tokenMultiplier": {
+              "value": "8",
+              "block": "0x3df023a"
+            }
+          }
+        }
+      },
+      "position": {
+        "wallet": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+        "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+        "rawBalanceUnits": "1560794904",
+        "uiBalanceUnits": "12486359232",
+        "uiMethod": "balanceOfUI",
+        "shareEquivalent": "124.86359232",
+        "totalSupplyUnits": "274691353669",
+        "onchainMultiplier": "8",
+        "balancesAgree": true,
+        "multiplierWad": "8000000000000000000"
+      },
+      "nav": {
+        "state": "FRESH",
+        "reasons": [],
+        "ageSeconds": 1070,
+        "maxNavAgeMinutes": 60,
+        "updatedAt": "2026-12-02T02:30:55Z",
+        "oracleStatus": "READ",
+        "oracle": {
+          "status": "READ",
+          "round": {
+            "roundId": "36893488147419109441",
+            "price": "721.6598304",
+            "startedAt": "2026-12-02T02:30:42.000Z",
+            "updatedAt": "2026-12-02T02:30:55.000Z",
+            "answeredInRound": "36893488147419109441",
+            "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+            "block": "0x3df023a"
+          },
+          "tokenMultiplier": {
+            "value": "8",
+            "block": "0x3df023a"
+          }
+        },
+        "divergenceBps": "0",
+        "maxDivergenceBps": 100,
+        "evaluatedAt": "2026-12-02T02:48:45.557Z"
+      },
+      "multiplierComparison": "EXACT",
+      "referenceValue": {
+        "ticker": "SNDKc",
+        "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+        "basis": "TOKEN_NAV",
+        "price_usd": "721.6598304",
+        "raw_balance_units": "1560794904",
+        "normalized_tokens": "15.60794904",
+        "multiplier": "8",
+        "share_equivalent_ui": "124.86359232",
+        "naive_erc20_usd": "11263.629857098242816",
+        "true_b20_usd": "11263.629857098242816",
+        "mispricing_delta_usd": "0",
+        "mispricing_bps": "0",
+        "mispricing_pct": "0.00",
+        "unit_mismatch_pct": "87.50",
+        "multiplier_drift_bps": "70000"
+      }
+    },
+    "b20_evaluate_agent_guard": {
+      "decision": "BLOCK",
+      "reasons": [
+        "MULTIPLIER_DRIFT_LIMIT"
+      ],
+      "blockReasons": [
+        "MULTIPLIER_DRIFT_LIMIT"
+      ],
+      "warnings": [],
+      "safeShareEquivalent": "8",
+      "multiplierEvidence": {
+        "apiMultiplier": "8",
+        "onchain": {
+          "value": "8",
+          "block": "0x3df0241"
+        },
+        "comparison": "EXACT"
+      },
+      "values": {
+        "ticker": "SNDKc",
+        "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+        "basis": "TOKEN_NAV",
+        "price_usd": "721.6598304",
+        "raw_balance_units": "100000000",
+        "normalized_tokens": "1",
+        "multiplier": "8",
+        "share_equivalent_ui": "8",
+        "naive_erc20_usd": "721.6598304",
+        "true_b20_usd": "721.6598304",
+        "mispricing_delta_usd": "0",
+        "mispricing_bps": "0",
+        "mispricing_pct": "0.00",
+        "unit_mismatch_pct": "87.50",
+        "multiplier_drift_bps": "70000"
+      },
+      "nav": {
+        "state": "FRESH",
+        "reasons": [],
+        "ageSeconds": 1071,
+        "maxNavAgeMinutes": 60,
+        "updatedAt": "2026-12-02T02:30:55Z",
+        "oracleStatus": "READ",
+        "oracle": {
+          "status": "READ",
+          "round": {
+            "roundId": "36893488147419109441",
+            "price": "721.6598304",
+            "startedAt": "2026-12-02T02:30:42.000Z",
+            "updatedAt": "2026-12-02T02:30:55.000Z",
+            "answeredInRound": "36893488147419109441",
+            "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+            "block": "0x3df0241"
+          },
+          "tokenMultiplier": {
+            "value": "8",
+            "block": "0x3df0241"
+          }
+        },
+        "divergenceBps": "0",
+        "maxDivergenceBps": 100,
+        "evaluatedAt": "2026-12-02T02:48:46.289Z"
+      },
+      "source": "LIVE_API",
+      "decisionContext": "LOCAL_POLICY_EVALUATION",
+      "evaluatedAt": "2026-12-02T02:48:46.289Z",
+      "capturedAt": "2026-12-02T02:48:42.629Z",
+      "policy": {
+        "ticker": "SNDKc",
+        "rawBalanceUnits": "100000000",
+        "maxMultiplierDriftBps": 100,
+        "maxNavAgeMinutes": 60,
+        "maxPositionUsd": "10000",
+        "requireProspectus": true,
+        "allowPaused": false
+      },
+      "registry": {
+        "policy": "0x8453000000000000000000000000000000000002",
+        "manager": "0xD1Ca4dAcdf3231011D175351f1f02D15C7c5664C",
+        "factory": "0x4bA3E29E254F25E94E61C4c9d67b37027331534D"
+      },
+      "evidence": {
+        "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+        "isin": "US80004C2008",
+        "adgmIsin": "AE000A4AWGU5",
+        "firstMint": "2026-09-03T18:13:27Z",
+        "supply": "2745.16353669",
+        "pausedFeatures": [],
+        "prospectuses": [
+          {
+            "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-sndkc---3sept2026.pdf",
+            "type": "primary",
+            "date": "2026-09-03"
+          }
+        ],
+        "feed": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA"
+      }
+    }
+  }
+}

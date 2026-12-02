@@ -1,0 +1,455 @@
+{
+  "source": "Headless Chromium reading the production terminal, offline after initial load",
+  "browser": "158.0.8127.37",
+  "captureFps": 12,
+  "burnedInEnglishCues": 10,
+  "video": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "24/1",
+        "nb_frames": "1296"
+      }
+    ],
+    "format": {
+      "duration": "54.000000",
+      "size": "1064059"
+    }
+  },
+  "layout": {
+    "composition": "FFmpeg vstack of separate browser and caption inputs",
+    "screenHeightPx": 960,
+    "captionHeightPx": 120,
+    "widthPx": 1920,
+    "referenceColumns": 2,
+    "referenceRows": 5
+  },
+  "cues": [
+    {
+      "from": 0,
+      "to": 6,
+      "sampleAt": 1,
+      "text": "One SNDKc represents eight shares. The frozen Coinbase snapshot supplies the multiplier.",
+      "appFramesChecked": 72,
+      "captionInkPx": {
+        "left": 296,
+        "right": 1624,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 307,
+      "appTargetBoundsPx": {
+        "shares": {
+          "top": 414,
+          "bottom": 465
+        },
+        "scenario": {
+          "top": 480,
+          "bottom": 610
+        },
+        "reconcile": {
+          "top": 609,
+          "bottom": 653
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 6,
+      "to": 12,
+      "sampleAt": 8,
+      "text": "At a simulated $100 per share, one token is worth $800. Ignoring the share conversion misses 87.50%.",
+      "appFramesChecked": 72,
+      "captionInkPx": {
+        "left": 218,
+        "right": 1702,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 58,
+      "appTargetBoundsPx": {
+        "title": {
+          "top": 409,
+          "bottom": 436
+        },
+        "values": {
+          "top": 582,
+          "bottom": 660
+        },
+        "explanation": {
+          "top": 802,
+          "bottom": 827
+        },
+        "policyButton": {
+          "top": 841,
+          "bottom": 881
+        },
+        "navNote": {
+          "top": 885,
+          "bottom": 902
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 12,
+      "to": 18,
+      "sampleAt": 14,
+      "text": "The official NAV is already per token. Both models value one SNDKc at $725.38 in this snapshot.",
+      "appFramesChecked": 72,
+      "captionInkPx": {
+        "left": 266,
+        "right": 1654,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 35,
+      "appTargetBoundsPx": {
+        "title": {
+          "top": 409,
+          "bottom": 436
+        },
+        "values": {
+          "top": 582,
+          "bottom": 660
+        },
+        "explanation": {
+          "top": 802,
+          "bottom": 850
+        },
+        "policyButton": {
+          "top": 865,
+          "bottom": 904
+        },
+        "navNote": {
+          "top": 909,
+          "bottom": 925
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 18,
+      "to": 23,
+      "sampleAt": 20,
+      "text": "PMc has a 1.558821… multiplier. The issuer provides no token NAV, so its dollar value stays unknown.",
+      "appFramesChecked": 60,
+      "captionInkPx": {
+        "left": 235,
+        "right": 1685,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 35,
+      "appTargetBoundsPx": {
+        "title": {
+          "top": 409,
+          "bottom": 436
+        },
+        "values": {
+          "top": 582,
+          "bottom": 660
+        },
+        "explanation": {
+          "top": 802,
+          "bottom": 850
+        },
+        "policyButton": {
+          "top": 865,
+          "bottom": 904
+        },
+        "navNote": {
+          "top": 909,
+          "bottom": 925
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 23,
+      "to": 29,
+      "sampleAt": 27,
+      "text": "At the same simulated $100 per share, ignoring the PMc multiplier understates the value by 35.85%.",
+      "appFramesChecked": 72,
+      "captionInkPx": {
+        "left": 233,
+        "right": 1687,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 58,
+      "appTargetBoundsPx": {
+        "title": {
+          "top": 409,
+          "bottom": 436
+        },
+        "values": {
+          "top": 582,
+          "bottom": 660
+        },
+        "explanation": {
+          "top": 802,
+          "bottom": 827
+        },
+        "policyButton": {
+          "top": 841,
+          "bottom": 881
+        },
+        "navNote": {
+          "top": 885,
+          "bottom": 902
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 29,
+      "to": 35,
+      "sampleAt": 31,
+      "text": "The agent guard checks the official token NAV. Its default drift limit blocks SNDKc in this local replay.",
+      "appFramesChecked": 72,
+      "captionInkPx": {
+        "left": 228,
+        "right": 1692,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 172,
+      "appTargetBoundsPx": {
+        "verdict": {
+          "top": 446,
+          "bottom": 536
+        },
+        "reasons": {
+          "top": 553,
+          "bottom": 581
+        },
+        "exports": {
+          "top": 749,
+          "bottom": 788
+        },
+        "positionCap": {
+          "top": 695,
+          "bottom": 736
+        },
+        "brand": {
+          "top": 12,
+          "bottom": 53
+        }
+      }
+    },
+    {
+      "from": 35,
+      "to": 40,
+      "sampleAt": 37,
+      "text": "Raise the drift limit to 70,000 basis points. The frozen SNDKc evidence now passes.",
+      "appFramesChecked": 60,
+      "captionInkPx": {
+        "left": 350,
+        "right": 1570,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 181,
+      "appTargetBoundsPx": {
+        "verdict": {
+          "top": 446,
+          "bottom": 536
+        },
+        "reasons": {
+          "top": 553,
+          "bottom": 572
+        },
+        "exports": {
+          "top": 740,
+          "bottom": 779
+        },
+        "positionCap": {
+          "top": 695,
+          "bottom": 736
+        },
+        "brand": {
+          "top": 12,
+          "bottom": 53
+        }
+      }
+    },
+    {
+      "from": 40,
+      "to": 45,
+      "sampleAt": 42,
+      "text": "Cap the position at $10. One CRCLc is worth $48.93 at the frozen NAV, so the guard blocks it.",
+      "appFramesChecked": 60,
+      "captionInkPx": {
+        "left": 286,
+        "right": 1634,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 172,
+      "appTargetBoundsPx": {
+        "verdict": {
+          "top": 446,
+          "bottom": 536
+        },
+        "reasons": {
+          "top": 553,
+          "bottom": 581
+        },
+        "exports": {
+          "top": 749,
+          "bottom": 788
+        },
+        "positionCap": {
+          "top": 695,
+          "bottom": 736
+        },
+        "brand": {
+          "top": 12,
+          "bottom": 53
+        }
+      }
+    },
+    {
+      "from": 45,
+      "to": 49,
+      "sampleAt": 46,
+      "text": "Open the same CRCLc position in reconciliation to check its token NAV.",
+      "appFramesChecked": 48,
+      "captionInkPx": {
+        "left": 438,
+        "right": 1482,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 35,
+      "appTargetBoundsPx": {
+        "title": {
+          "top": 409,
+          "bottom": 436
+        },
+        "values": {
+          "top": 582,
+          "bottom": 660
+        },
+        "explanation": {
+          "top": 802,
+          "bottom": 850
+        },
+        "policyButton": {
+          "top": 865,
+          "bottom": 904
+        },
+        "navNote": {
+          "top": 909,
+          "bottom": 925
+        },
+        "brand": {
+          "top": 19,
+          "bottom": 59
+        }
+      }
+    },
+    {
+      "from": 49,
+      "to": 54,
+      "sampleAt": 51,
+      "text": "Back in the guard, the $10 cap still blocks CRCLc. JSON and CSV carry the same decision.",
+      "appFramesChecked": 60,
+      "captionInkPx": {
+        "left": 310,
+        "right": 1610,
+        "top": 1000,
+        "bottom": 1039
+      },
+      "minTargetClearancePx": 172,
+      "appTargetBoundsPx": {
+        "verdict": {
+          "top": 446,
+          "bottom": 536
+        },
+        "reasons": {
+          "top": 553,
+          "bottom": 581
+        },
+        "exports": {
+          "top": 749,
+          "bottom": 788
+        },
+        "positionCap": {
+          "top": 695,
+          "bottom": 736
+        },
+        "brand": {
+          "top": 12,
+          "bottom": 53
+        }
+      }
+    }
+  ],
+  "decodedLayoutCheck": {
+    "passed": true,
+    "decodedFramesCompared": 1296,
+    "appCaptureFramesChecked": 648,
+    "appRowsInclusive": [
+      0,
+      959
+    ],
+    "captionRowsInclusive": [
+      960,
+      1079
+    ],
+    "minAppSsimY": 0.999664,
+    "minCaptionSsimY": 0.9999,
+    "minTargetClearancePx": 35,
+    "reportedTimes": [
+      {
+        "seconds": 8,
+        "appSsimY": 0.999765,
+        "captionSsimY": 0.99999,
+        "buttonBottomPx": 881,
+        "explanationBottomPx": 827,
+        "navNoteBottomPx": 902,
+        "stripStartsPx": 960
+      },
+      {
+        "seconds": 27,
+        "appSsimY": 0.999763,
+        "captionSsimY": 0.999992,
+        "buttonBottomPx": 881,
+        "explanationBottomPx": 827,
+        "navNoteBottomPx": 902,
+        "stripStartsPx": 960
+      },
+      {
+        "seconds": 46,
+        "appSsimY": 0.999798,
+        "captionSsimY": 0.999993,
+        "buttonBottomPx": 904,
+        "explanationBottomPx": 850,
+        "navNoteBottomPx": 925,
+        "stripStartsPx": 960
+      }
+    ],
+    "mediaSha256": "be490ebafa835fdf67808905e534ef72fdac12ab9c5c36febaadaedf6ac46b95",
+    "referenceSha256": "b8972652b6328d235fc281f1dc39451c19e909a26b1c9f790c4e9d3cc5d54eea"
+  }
+}
