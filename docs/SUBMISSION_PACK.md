@@ -1,12 +1,12 @@
 # B20 Stock Sentinel · Agentic Stock Finance
 
-Prepared for Gemini review and publication by the entrant. The official campaign lists $21,000 in prizes for Agentic Stock Finance. The campaign page sets the final deadline at December 12, 2026, 23:59 UTC (December 13, 07:59 in Beijing). Its rules require an entrant's public X post with a video and @buildonbase, followed by the official submission form. [Campaign](https://www.base.org/stocksmaxxing) · [Official Rules, sections 5–7](https://www.base.org/stocksmaxxing/rules)
+Public submission summary for Base Stocks Maxxing Season. The official campaign lists $21,000 in prizes for Agentic Stock Finance. The campaign page sets the final deadline at December 12, 2026, 23:59 UTC (December 13, 07:59 in Beijing). Its rules require an entrant's public X post with a video and @buildonbase, followed by the official submission form. [Campaign](https://www.base.org/stocksmaxxing) · [Official Rules, sections 5–7](https://www.base.org/stocksmaxxing/rules)
 
 ## X draft
 
-> One SNDKc represents eight shares. Its token NAV already includes that multiplier. B20 Stock Sentinel gives agents a read-only MCP check for unit errors, stale feeds and missing filings on Base. Watch the 54-second demo [LOOM_URL] @buildonbase
+> One SNDKc represents eight shares. Its token NAV already includes that multiplier. B20 Stock Sentinel gives agents a read-only MCP check for unit errors, stale feeds and missing filings on Base. Watch the 54-second demo https://github.com/z121245017-ai/b20-stock-sentinel/releases/download/v1.0.0/demo_b20_sentinel_1080p.mp4 @buildonbase
 
-Replace the video placeholder with the entrant's public Loom URL. Upload **demo_b20_sentinel_1080p.mp4** for the video. The ten English captions are burned in. **demo_captions.vtt** provides the same text as a separate track.
+Direct 1080p demo video (54s, burned-in English captions): https://github.com/z121245017-ai/b20-stock-sentinel/releases/download/v1.0.0/demo_b20_sentinel_1080p.mp4 · Live interactive demo: https://z121245017-ai.github.io/b20-stock-sentinel/ · Public repo: https://github.com/z121245017-ai/b20-stock-sentinel . Upload **demo_b20_sentinel_1080p.mp4** for the video. The ten English captions are burned in. **demo_captions.vtt** provides the same text as a separate track.
 
 ## Project description
 
@@ -33,7 +33,7 @@ On December 2 the official campaign's **Apply Now** link opened **Stocks Maxxing
 | Intended Base track | Agentic Stock Finance |
 | Launch partners | None |
 | Most valuable support | Feedback on the MCP risk schema and integration testing with Base agent builders. |
-| Product or demo URL | Enter the actual public Loom or product URL once published. The application permits N/A before publication. |
+| Product or demo URL | https://z121245017-ai.github.io/b20-stock-sentinel/ |
 | Why select this project? | An agent can make a unit mistake even when a price looks valid. We demonstrate it on real B20 records, prevent double-counting in official NAV, and ship an offline replay and same-block Base reads that a judge can reproduce. |
 | Consent to share contact / project details with partners | Entrant chooses personally |
 | Confirmation of rules and conditions | Entrant reads and answers personally |
@@ -42,9 +42,9 @@ On December 2 the official campaign's **Apply Now** link opened **Stocks Maxxing
 | Final-submission material | Value to provide when the field appears |
 | --- | --- |
 | Track and project title | Agentic Stock Finance · B20 Stock Sentinel |
-| Video / demo | Entrant's published Loom URL |
+| Video / demo | https://github.com/z121245017-ai/b20-stock-sentinel/releases/download/v1.0.0/demo_b20_sentinel_1080p.mp4 |
 | Public X post | Actual URL of the entrant's post tagging @buildonbase |
-| Source URL | Actual public repository URL after the owner publishes the MIT project |
+| Source URL | https://github.com/z121245017-ai/b20-stock-sentinel after the owner publishes the MIT project |
 | What shipped / Base integration | Use the project description and dated evidence above |
 | Deployment address, transaction, volume or project token if asked | N/A. The project reads existing issuer and oracle contracts. |
 | Team and eligibility | Entrant's actual team and personal attestations |
